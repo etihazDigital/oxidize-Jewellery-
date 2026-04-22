@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product | ETIHAZ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">ETIHAZ</div>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Shop</a>
+    <a href="#">❤️</a>
+    <a href="#">🛒</a>
+  </nav>
+</header>
+
+<section class="product-detail">
+
+  <div class="product-container">
+
+    <img id="product-img">
+
+    <div class="product-info">
+      <h1 id="product-name"></h1>
+      <p id="product-price"></p>
+
+      <p class="desc">
+        Crafted with premium oxidised finish, this piece enhances your elegance 
+        and adds a bold royal touch to your look.
+      </p>
+
+      <div class="actions">
+        <button>❤️ Wishlist</button>
+        <button>🛒 Add to Cart</button>
+      </div>
+
+      <button class="buy">Buy Now</button>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+
+const products = [
+
+  {id:1, name:"Classic Jhumka", price:"₹999", img:"https://i.postimg.cc/2806fmph/Whats-App-Image-2026-04-21-at-1-21-06-AM.jpg"},
+  {id:2, name:"Treditional Jhumka", price:"₹1299", img:"https://i.postimg.cc/MKLSDGJK/Whats-App-Image-2026-04-21-at-1-21-06-AM-(1).jpg"},
+  {id:3, name:"Oxidised kada", price:"₹799", img:"https://i.postimg.cc/QdcyTNX0/Whats-App-Image-2026-04-21-at-1-21-07-AM.jpg"},
+  {id:4, name:"Boho Necklace", price:"₹699", img:"https://i.postimg.cc/fWF2qSyH/Whats-App-Image-2026-04-21-at-1-21-07-AM-(2).jpg"},
+  {id:5, name:"Classic Jhumka II", price:"₹899", img:"https://i.postimg.cc/4dj0cYhQ/Whats-App-Image-2026-04-21-at-1-21-08-AM-(1).jpg"},
+
+  {id:6, name:"Royal Necklace", price:"₹1099", img:"https://i.postimg.cc/PqpbGP08/Whats-App-Image-2026-04-21-at-1-21-04-AM-(2).jpg"},
+  {id:7, name:"Oxidised Jhumka", price:"₹1399", img:"https://i.postimg.cc/L5Vqr1Rj/desi-earrings.jpg"},
+  {id:8, name:"Treditional Jhumkahumka II", price:"₹899", img:"https://i.postimg.cc/0jC6LwxY/Oxidised-Silver-Jhumka-Earrings-Vintage-Tribal-Ethnic-Jewelry.jpg"},
+  {id:9, name:"Classy Jhumka", price:"₹799", img:"https://i.postimg.cc/mD5p7tKy/Oxidized-Earrings-Indian-Traditional-Jewelry-oxidized-jhumka-oxidized-navratri-indian-jewelry.jpg"},
+  {id:10, name:"Classy Jhumka II", price:"₹999", img:"https://i.postimg.cc/MTF31vg7/Beautiful-earring-stylish-earrings-trendy-earrings-oxidized-earring-metal-earrings-mirror-earrings.jpg"},
+
+  {id:11, name:"Statement Set", price:"₹1199", img:"https://i.postimg.cc/ZnL91dZy/Oxidised-Necklace-for-Navratri-antique-design.jpg"},
+  {id:12, name:"Elegant Choker", price:"₹1499", img:"https://i.postimg.cc/25m5f5c3/Buy-Oxidized-Silver-Indian-Bridal-Jewelry-Set-Long-Necklace-Jhumki-Earrings-Online-in-India-Etsy.jpg"},
+  {id:13, name:"Classic Drop", price:"₹899", img:"https://i.postimg.cc/brngbLxY/image.jpg"},
+  {id:14, name:"Oxidised Jhumka", price:"₹999", img:"https://i.postimg.cc/rmPZ5K7J/Unique-Oxidised-Silver-Jhumka-Earrings-Handcrafted-Tribal-Fusion-Statement-Jewelry.jpg"},
+  {id:15, name:"Boho Charm", price:"₹799", img:"https://i.postimg.cc/yNBNzNQ8/Indulge-in-the-irresistible-charm-of-authentic.jpg"},
+  {id:16, name:"Signature Piece", price:"₹1599", img:"https://i.postimg.cc/xCg4s67p/Milan-Aarts-Oxidised-Silver-Silver-Silver-Jewellery-Set-Price-in-India-Buy-Milan-Aarts-Oxidised-Silv.jpg"}
+
+];
+
+// GET ID FROM URL
+const params = new URLSearchParams(window.location.search);
+const id = parseInt(params.get("id"));
+
+// FIND PRODUCT
+const product = products.find(p => p.id === id);
+
+// DISPLAY
+document.getElementById("product-img").src = product.img;
+document.getElementById("product-name").innerText = product.name;
+document.getElementById("product-price").innerText = product.price;
+
+</script>
+<script src="script.js"></script>
+</body>
+</html>
